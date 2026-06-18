@@ -1,0 +1,9 @@
+{
+  "name": "TIGGYBANK",
+  "description": "A high-fidelity fintech platform with Nexus Prime admin features, prepaid card management, and cinematic financial lore tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
